@@ -1,0 +1,10 @@
+torch
+torchvision
+diffusers
+transformers
+accelerate
+gradio
+safetensors
+Pillow
+numpy
+opencv-python
